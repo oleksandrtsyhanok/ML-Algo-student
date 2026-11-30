@@ -10,7 +10,7 @@ staan in het notebook, de concrete uitwerking doe je zelf (een LLM vrij
 gebruiken mag, zolang je elke stap kunt uitleggen).
 
 ---
-
+ 
 ## 1. Overzicht van de map
 
 ### Basis (verplichte opstap)
